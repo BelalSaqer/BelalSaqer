@@ -6,6 +6,7 @@ Flutter Developer | Computer Science Graduate
 
 - 🎓 CS Graduate from Misr University for Science and Technology (2026)
 - 📱 Specialized in cross-platform mobile development with Flutter
+- 🏢 Software Development Intern at a POS solutions company (Nov 2026): Flutter kiosk integration and an Angular kiosk designer
 - 🔬 Co-author of a [published research paper](https://doi.org/10.5281/zenodo.22540660) on Edge AI & Digital Twin systems
 - 💼 3 years of freelancing — 75+ Flutter projects delivered for international clients
 - 🥈 Silver Medal — Huawei ICT Competition
@@ -13,8 +14,9 @@ Flutter Developer | Computer Science Graduate
 
 ## Tech Stack
 
-**Languages:** Dart, Python, C++, Java, C#
+**Languages:** Dart, TypeScript, Python, C++, Java, C#
 **Mobile:** Flutter, Riverpod, Bloc/Cubit, Provider, Firebase, REST APIs, Local Storage (SQLite, Hive), Arabic/RTL Localization
+**Web:** Angular, Vitest, IndexedDB, Firebase Hosting; familiar with ASP.NET Core APIs
 **Backend/Integration:** FastAPI, MQTT
 **AI Integration:** TensorFlow Lite, SHAP Explainability, Edge AI, LLM API Integration
 **Tools:** Git & GitHub, Android Studio, VS Code, Figma, Notion
@@ -34,6 +36,14 @@ Real-time factory monitoring system combining Flutter, Firebase, Edge AI (LSTM +
 Kanban app with live sync and presence built on Firestore listeners, server-enforced roles via Security Rules, CSV import/export, @mentions, and AI-assisted task breakdown. Covered by 69 unit and widget tests plus a Playwright E2E suite.
 
 [Repository](https://github.com/BelalSaqer/FlowBoard) · [Live Demo](https://flowboard-app-7539.web.app)
+
+---
+
+### 🧾 Kiosk Blueprint — Guided Self-Order Kiosk Designer (Internship Work)
+
+A guided seven-step web designer (Angular) where a restaurant designs its self-order kiosk on a live preview, a small design server (ASP.NET Core), and a Flutter kiosk app that applies the design. I built the guided designer, its four-colour palette with WCAG contrast checks, and a server-less demo build (browser storage, IndexedDB media). 484 designer tests. Published brand-free with permission.
+
+[Repository](https://github.com/BelalSaqer/kiosk-blueprint) · [Live Demo](https://kiosk-blueprint-demo.web.app)
 
 ---
 
