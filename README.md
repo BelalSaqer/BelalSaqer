@@ -39,9 +39,9 @@ Kanban app with live sync and presence built on Firestore listeners, server-enfo
 
 ---
 
-### 🧾 Kiosk Blueprint — Guided Self-Order Kiosk Designer (Internship Work)
+### 🧾 Kiosk Blueprint — Guided Self-Order Kiosk Designer
 
-A guided seven-step web designer (Angular) where a restaurant designs its self-order kiosk on a live preview, a small design server (ASP.NET Core), and a Flutter kiosk app that applies the design. I built the guided designer, its four-colour palette with WCAG contrast checks, and a server-less demo build (browser storage, IndexedDB media). 484 designer tests. Published brand-free with permission.
+A guided seven-step web designer (Angular) where a restaurant designs its self-order kiosk on a live preview, a small design server (ASP.NET Core), and a Flutter kiosk app that applies the design. Started during my internship (published brand-free with permission) and hardened after it: the guided designer with a four-colour palette and WCAG contrast checks, a server-less demo build (browser storage, IndexedDB media), money as integer halalas with a ZATCA-aware receipt, and concurrency fixes in the server. 750 tests across the three parts, with formatting, linting and tests run by CI on every push.
 
 [Repository](https://github.com/BelalSaqer/kiosk-blueprint) · [Live Demo](https://kiosk-blueprint-demo.web.app)
 
