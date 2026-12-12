@@ -6,10 +6,10 @@ Flutter Developer | Computer Science Graduate
 
 - 🎓 CS Graduate from Misr University for Science and Technology (2026)
 - 📱 Specialized in cross-platform mobile development with Flutter
-- 🏢 Software Development Intern at a POS solutions company (Nov 2026): Flutter kiosk integration and an Angular kiosk designer
-- 🔬 Co-author of a [published research paper](https://doi.org/10.5281/zenodo.22540660) on Edge AI & Digital Twin systems
-- 💼 3 years of freelancing — 75+ Flutter projects delivered for international clients
-- 🥈 Silver Medal — Huawei ICT Competition
+- 🏢 Software Engineering Intern at a POS solutions company (Nov 2026): redesigned an Angular kiosk designer and extended a Flutter kiosk app
+- 🔬 Co-author of a [research preprint](https://doi.org/10.5281/zenodo.22540659) on Edge AI & Digital Twin systems
+- 💼 3 years of freelancing: 75+ client projects, from 15+ complete apps to feature work and fixes
+- 🥈 Silver Medal, Huawei ICT Competition
 - 🌍 Based in Saudi Arabia | Open to On-site & Remote Roles Worldwide
 
 ## Tech Stack
@@ -17,41 +17,41 @@ Flutter Developer | Computer Science Graduate
 **Languages:** Dart, TypeScript, Python, C++, Java, C#
 **Mobile:** Flutter, Riverpod, Bloc/Cubit, Provider, Firebase, REST APIs, Local Storage (SQLite, Hive), Arabic/RTL Localization
 **Web:** Angular, Vitest, IndexedDB, Firebase Hosting; familiar with ASP.NET Core APIs
-**Backend/Integration:** FastAPI, MQTT
+**Backend/Integration:** Cloudflare Workers, FastAPI, MQTT
 **AI Integration:** TensorFlow Lite, SHAP Explainability, Edge AI, LLM API Integration
-**Tools:** Git & GitHub, Android Studio, VS Code, Figma, Notion
+**Tools:** Git & GitHub, GitHub Actions, Android Studio, VS Code, Figma, Notion
 
 ## Featured Projects
 
-### 🏭 Digital Twin for Industrial Machines — Graduation Project
+### 🧾 Kiosk Blueprint: Guided Self-Order Kiosk Designer
 
-Real-time factory monitoring system combining Flutter, Firebase, Edge AI (LSTM + SHAP), and MQTT streaming. Development & Integration Lead on a team of 5. Graded A*.
+A restaurant designs its self-order kiosk in a guided seven-step web designer (Angular) with a live preview it can order on, and a Flutter app runs that design on a kiosk, a tablet or a guest's phone, in Arabic and English. From my internship, published brand-free with the company's permission. In the internship I redesigned the designer's whole UI and extended the Flutter kiosk app; the server is the company's, with small fixes from me. After it I added QR table ordering on phones, landscape layouts, the Android build, CI, and 573 of the repo's 1,005 tests.
 
-[Repository](https://github.com/BelalSaqer/DigitalTwin_For_Industrial_Machines) · [Showcase](https://digital-twin-showcase-belals.web.app/) · [Published Paper (DOI)](https://doi.org/10.5281/zenodo.22540660)
-
----
-
-### 🗂️ FlowBoard — Real-Time Collaborative Task Board
-
-Kanban app with live sync and presence built on Firestore listeners, server-enforced roles via Security Rules, CSV import/export, @mentions, and AI-assisted task breakdown. Covered by 69 unit and widget tests plus a Playwright E2E suite.
-
-[Repository](https://github.com/BelalSaqer/FlowBoard) · [Live Demo](https://flowboard-app-7539.web.app)
+[Repository](https://github.com/BelalSaqer/kiosk-blueprint) · [Designer demo](https://kiosk-blueprint-demo.web.app) · [Kiosk demo](https://kiosk-blueprint-kiosk.web.app)
 
 ---
 
-### 🧾 Kiosk Blueprint — Guided Self-Order Kiosk Designer
+### 🗂️ FlowBoard: Real-Time Collaborative Task Board
 
-A guided seven-step web designer (Angular) where a restaurant designs its self-order kiosk on a live preview, a small design server (ASP.NET Core), and a Flutter kiosk app that applies the design. Started during my internship (published brand-free with permission) and hardened after it: the guided designer with a four-colour palette and WCAG contrast checks, a server-less demo build (browser storage, IndexedDB media), money as integer halalas with a ZATCA-aware receipt, and concurrency fixes in the server. 750 tests across the three parts, with formatting, linting and tests run by CI on every push.
+Kanban app with live sync and presence built on Firestore listeners, owner/editor/viewer roles enforced by Security Rules, CSV import/export, @mentions, and AI-suggested subtasks. 259 Flutter tests (89% line coverage) plus 31 security-rule tests, with CI on every pull request.
 
-[Repository](https://github.com/BelalSaqer/kiosk-blueprint) · [Live Demo](https://kiosk-blueprint-demo.web.app)
+[Repository](https://github.com/BelalSaqer/FlowBoard) · [Live Demo](https://flowboard-app.web.app)
 
 ---
 
-### 🪐 Solar System Visualization — Personal Project
+### 🪐 Solar System Visualization: Personal Project
 
-Interactive cross-platform solar system explorer with a hand-rolled 2D pseudo-3D renderer, live NASA data, and an AI astronomy chat assistant backed by Cloudflare Workers AI. Runs from one codebase on 6 platforms.
+Interactive solar system drawn with Flutter's Canvas (no 3D engine), with a timeline, a quiz, NASA's picture of the day, and an AI astronomy chat backed by Cloudflare Workers AI. Built and checked on web and Windows, built for Android in CI. 93% line coverage.
 
 [Repository](https://github.com/BelalSaqer/Solar-System-Visualization) · [Live Demo](https://solar-system-3d-viz.web.app)
+
+---
+
+### 🏭 Digital Twin for Industrial Machines: Graduation Project
+
+Real-time factory monitoring system combining Flutter, Firebase, Edge AI (LSTM + SHAP), and MQTT streaming, built by a team of 5. My part: the Flutter dashboard's state layer, live MQTT telemetry, Firebase and role-based access. Graded A*.
+
+[Repository](https://github.com/BelalSaqer/DigitalTwin_For_Industrial_Machines) · [Showcase](https://digital-twin-showcase.web.app/) · [Paper (DOI)](https://doi.org/10.5281/zenodo.22540659)
 
 ## Let's Connect
 
