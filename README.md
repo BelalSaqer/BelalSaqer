@@ -6,9 +6,9 @@ Flutter Developer | Computer Science Graduate
 
 - 🎓 CS Graduate from Misr University for Science and Technology (2026)
 - 📱 Specialized in cross-platform mobile development with Flutter
-- 🏢 Software Engineering Intern at a POS solutions company (Nov 2026): redesigned an Angular kiosk designer and extended a Flutter kiosk app
+- 🏢 Software Development Intern at a POS solutions company (Nov 2026): redesigned an Angular kiosk designer and extended a Flutter kiosk app
 - 🔬 Co-author of a [research preprint](https://doi.org/10.5281/zenodo.22540659) on Edge AI & Digital Twin systems
-- 💼 3 years of freelancing: 75+ client projects, from 15+ complete apps to feature work and fixes
+- 💼 3 years of freelancing: 75+ client projects, from complete apps to feature work and fixes
 - 🥈 Silver Medal, Huawei ICT Competition
 - 🌍 Based in Saudi Arabia | Open to On-site & Remote Roles Worldwide
 
