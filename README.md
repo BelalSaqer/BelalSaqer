@@ -14,10 +14,10 @@ Flutter Developer | Computer Science Graduate
 
 ## Tech Stack
 
-**Languages:** Dart, TypeScript, Python, C++, Java, C#
+**Languages:** Dart, TypeScript, Python, C++, Java
 **Mobile:** Flutter, Riverpod, Bloc/Cubit, Provider, Firebase, REST APIs, Local Storage (SQLite, Hive), Arabic/RTL Localization
 **Web:** Angular, Vitest, IndexedDB, Firebase Hosting; familiar with ASP.NET Core APIs
-**Backend/Integration:** Cloudflare Workers, FastAPI, MQTT
+**Backend/Integration:** FastAPI, Cloudflare Workers, MQTT, REST APIs
 **AI Integration:** TensorFlow Lite, SHAP Explainability, Edge AI, LLM API Integration
 **Tools:** Git & GitHub, GitHub Actions, Android Studio, VS Code, Figma, Notion
 
@@ -33,7 +33,7 @@ Real-time factory monitoring system combining Flutter, Firebase, Edge AI (LSTM +
 
 ### 🧾 Kiosk Blueprint: Guided Self-Order Kiosk Designer
 
-A restaurant designs its self-order kiosk in a guided seven-step web designer (Angular) with a live preview it can order on, and a Flutter app runs that design on a kiosk, a tablet or a guest's phone, in Arabic and English. From my internship, published brand-free with the company's permission. In the internship I redesigned the designer's whole UI and extended the Flutter kiosk app; the server is the company's, with small fixes from me. After it I added QR table ordering on phones, landscape layouts, the Android build, CI, and 573 of the repo's 1,005 tests.
+A restaurant designs its self-order kiosk in a guided seven-step web designer (Angular) with a live preview it can order on, and a Flutter app runs that design on a kiosk, a tablet or a guest's phone, in Arabic and English. From my internship, published brand-free with the company's permission. In the internship I redesigned the designer's whole UI, extended the Flutter kiosk app and wrote 462 tests in the company's kiosk code; the server is the company's. After it I added QR table ordering on phones, landscape layouts, the Android build, CI, small server fixes, and 573 of the repo's 1,005 tests.
 
 [Repository](https://github.com/BelalSaqer/kiosk-blueprint) · [Designer demo](https://kiosk-blueprint-demo.web.app) · [Kiosk demo](https://kiosk-blueprint-kiosk.web.app)
 
@@ -55,4 +55,4 @@ Interactive solar system drawn with Flutter's Canvas (no 3D engine), with a time
 
 ## Let's Connect
 
-[linkedin.com/in/belalsaqer](https://linkedin.com/in/belalsaqer)
+[linkedin.com/in/belalsaqer](https://linkedin.com/in/belalsaqer) · [Belal7saqer@outlook.com](mailto:Belal7saqer@outlook.com)
