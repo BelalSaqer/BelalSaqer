@@ -23,11 +23,11 @@ Flutter Developer | Computer Science Graduate
 
 ## Featured Projects
 
-### 🗂️ FlowBoard: Real-Time Collaborative Task Board
+### 🏭 Digital Twin for Industrial Machines: Graduation Project
 
-Kanban app with live sync and presence built on Firestore listeners, owner/editor/viewer roles enforced by Security Rules, CSV import/export, @mentions, and AI-suggested subtasks. 259 Flutter tests (89% line coverage) plus 31 security-rule tests, with CI on every pull request.
+Real-time factory monitoring system combining Flutter, Firebase, Edge AI (LSTM + SHAP), and MQTT streaming, built by a team of 5. My part: the Flutter dashboard's state layer, live MQTT telemetry, Firebase and role-based access. Graded A*.
 
-[Repository](https://github.com/BelalSaqer/FlowBoard) · [Live Demo](https://flowboard-app.web.app)
+[Repository](https://github.com/BelalSaqer/DigitalTwin_For_Industrial_Machines) · [Showcase](https://digital-twin-showcase.web.app/) · [Paper (DOI)](https://doi.org/10.5281/zenodo.22540659)
 
 ---
 
@@ -39,11 +39,11 @@ A restaurant designs its self-order kiosk in a guided seven-step web designer (A
 
 ---
 
-### 🏭 Digital Twin for Industrial Machines: Graduation Project
+### 🗂️ FlowBoard: Real-Time Collaborative Task Board
 
-Real-time factory monitoring system combining Flutter, Firebase, Edge AI (LSTM + SHAP), and MQTT streaming, built by a team of 5. My part: the Flutter dashboard's state layer, live MQTT telemetry, Firebase and role-based access. Graded A*.
+Kanban app with live sync and presence built on Firestore listeners, owner/editor/viewer roles enforced by Security Rules, CSV import/export, @mentions, and AI-suggested subtasks. 259 Flutter tests (89% line coverage) plus 31 security-rule tests, with CI on every pull request.
 
-[Repository](https://github.com/BelalSaqer/DigitalTwin_For_Industrial_Machines) · [Showcase](https://digital-twin-showcase.web.app/) · [Paper (DOI)](https://doi.org/10.5281/zenodo.22540659)
+[Repository](https://github.com/BelalSaqer/FlowBoard) · [Live Demo](https://flowboard-app.web.app)
 
 ---
 
