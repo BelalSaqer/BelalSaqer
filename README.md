@@ -16,12 +16,12 @@ Flutter Developer | Computer Science Graduate
 
 ## Tech Stack
 
-**Languages:** Dart, TypeScript, Python, C++, Java, C#
-**Mobile:** Flutter, Riverpod, Bloc/Cubit, Provider, Firebase, REST APIs, Local Storage (SQLite, Hive), Arabic/RTL Localization
-**Web:** Angular, Vitest, IndexedDB, Firebase Hosting; familiar with ASP.NET Core APIs
-**Backend/Integration:** FastAPI, Cloudflare Workers, MQTT, REST APIs
-**AI Integration:** TensorFlow Lite, SHAP Explainability, Edge AI, LLM API Integration
-**Tools:** Git & GitHub, GitHub Actions, Android Studio, VS Code, Figma, Notion
+- **Languages:** Dart, TypeScript, Python, C++, Java, C#
+- **Mobile:** Flutter, Riverpod, Bloc/Cubit, Provider, Firebase, REST APIs, Local Storage (SQLite, Hive), Arabic/RTL Localization
+- **Web:** Angular, Vitest, IndexedDB, Firebase Hosting; familiar with ASP.NET Core APIs
+- **Backend/Integration:** FastAPI, Cloudflare Workers, MQTT, REST APIs
+- **AI Integration:** TensorFlow Lite, SHAP Explainability, Edge AI, LLM API Integration
+- **Tools:** Git & GitHub, GitHub Actions, Android Studio, VS Code, Figma, Notion
 
 ## Featured Projects
 
