@@ -2,6 +2,8 @@
 
 Flutter Developer | Computer Science Graduate
 
+🌐 **Portfolio:** [belalsaqer.web.app](https://belalsaqer.web.app)
+
 ## About Me
 
 - 🎓 CS Graduate from Misr University for Science and Technology (2026)
@@ -55,4 +57,4 @@ Interactive solar system drawn with Flutter's Canvas (no 3D engine), with a time
 
 ## Let's Connect
 
-[linkedin.com/in/belalsaqer](https://linkedin.com/in/belalsaqer) · [Belal7saqer@outlook.com](mailto:Belal7saqer@outlook.com)
+[belalsaqer.web.app](https://belalsaqer.web.app) · [linkedin.com/in/belalsaqer](https://linkedin.com/in/belalsaqer) · [Belal7saqer@outlook.com](mailto:Belal7saqer@outlook.com)
