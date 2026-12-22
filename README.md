@@ -7,7 +7,7 @@ Flutter Developer | Computer Science Graduate
 ## About Me
 
 - 🎓 CS Graduate from Misr University for Science and Technology (2026)
-- 📱 Specialized in cross-platform mobile development with Flutter
+- 📱 Specialized in cross-platform mobile development with Flutter, in Arabic and English with full RTL support
 - 🏢 Software Development Intern at a POS solutions company (Nov 2026): redesigned an Angular kiosk designer and extended a Flutter kiosk app
 - 🔬 Co-author of a [research preprint](https://doi.org/10.5281/zenodo.22540659) on Edge AI & Digital Twin systems
 - 💼 3 years of freelancing: 75+ client projects, from complete apps to feature work and fixes
@@ -27,15 +27,17 @@ Flutter Developer | Computer Science Graduate
 
 ### 🏭 Digital Twin for Industrial Machines: Graduation Project
 
-Real-time factory monitoring system combining Flutter, Firebase, Edge AI (LSTM + SHAP), and MQTT streaming, built by a team of 5. My part: the Flutter dashboard's state layer, live MQTT telemetry, Firebase and role-based access. Graded A*.
+Factory monitoring system combining Flutter, Firebase, Edge AI (LSTM + SHAP), and MQTT streaming, built by a team of 5. My part: the Flutter mobile app, with its state layer, live MQTT telemetry, Firebase and role-based access. Graded A*.
 
-[Repository](https://github.com/BelalSaqer/DigitalTwin_For_Industrial_Machines) · [Showcase](https://digital-twin-showcase.web.app/) · [Paper (DOI)](https://doi.org/10.5281/zenodo.22540659)
+[Repository](https://github.com/BelalSaqer/DigitalTwin_For_Industrial_Machines) · [Showcase](https://digital-twin-showcase.web.app/) · [Preprint (DOI)](https://doi.org/10.5281/zenodo.22540659)
 
 ---
 
 ### 🧾 Kiosk Blueprint: Guided Self-Order Kiosk Designer
 
-A restaurant designs its self-order kiosk in a guided seven-step web designer (Angular) with a live preview it can order on, and a Flutter app runs that design on a kiosk, a tablet or a guest's phone, in Arabic and English. From my internship, published brand-free with the company's permission. In the internship I redesigned the designer's whole UI, extended the Flutter kiosk app and wrote 462 tests in the company's kiosk code; the server is the company's. After it I added QR table ordering on phones, landscape layouts, the Android build, CI, small server fixes, and 573 of the repo's 1,005 tests.
+A restaurant designs its self-order kiosk in a guided seven-step web designer (Angular) with a live preview it can order on, and a Flutter app runs that design on a kiosk, a tablet or a guest's phone, in Arabic and English.
+
+It began in my internship and is published brand-free with the company's permission. There I redesigned the designer's whole UI and extended the Flutter kiosk app; the server is the company's. Since then I have added QR table ordering on phones, landscape layouts, the Android build, CI and server fixes. 1,317 automated tests across the designer, the kiosk app and the server.
 
 [Repository](https://github.com/BelalSaqer/kiosk-blueprint) · [Designer demo](https://kiosk-blueprint-demo.web.app) · [Kiosk demo](https://kiosk-blueprint-kiosk.web.app)
 
@@ -43,7 +45,7 @@ A restaurant designs its self-order kiosk in a guided seven-step web designer (A
 
 ### 🗂️ FlowBoard: Real-Time Collaborative Task Board
 
-Kanban app with live sync and presence built on Firestore listeners, owner/editor/viewer roles enforced by Security Rules, CSV import/export, @mentions, and AI-suggested subtasks. 259 Flutter tests (89% line coverage) plus 31 security-rule tests, with CI on every pull request.
+Kanban app in Arabic and English with live sync and presence built on Firestore listeners, owner/editor/viewer roles enforced by Security Rules, CSV import/export, @mentions, and AI-suggested subtasks. 373 automated tests (90% line coverage), with CI on every pull request.
 
 [Repository](https://github.com/BelalSaqer/FlowBoard) · [Live Demo](https://flowboard-app.web.app)
 
@@ -51,7 +53,7 @@ Kanban app with live sync and presence built on Firestore listeners, owner/edito
 
 ### 🪐 Solar System Visualization: Personal Project
 
-Interactive solar system drawn with Flutter's Canvas (no 3D engine), with a timeline, a quiz, NASA's picture of the day, and an AI astronomy chat backed by Cloudflare Workers AI. Built and checked on web and Windows, built for Android in CI. 93% line coverage.
+Interactive solar system drawn with Flutter's Canvas (no 3D engine), in Arabic and English, with a timeline, a quiz, NASA's picture of the day with Arabic translation, and an AI astronomy chat backed by Cloudflare Workers AI. Runs on web and Windows, with Android builds in CI. Frame time cut from about 8 ms to 5 ms (measured in Chrome); 473 automated tests.
 
 [Repository](https://github.com/BelalSaqer/Solar-System-Visualization) · [Live Demo](https://solar-system-3d-viz.web.app)
 
