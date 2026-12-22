@@ -59,4 +59,4 @@ Interactive solar system drawn with Flutter's Canvas (no 3D engine), in Arabic a
 
 ## Let's Connect
 
-[belalsaqer.web.app](https://belalsaqer.web.app) · [linkedin.com/in/belalsaqer](https://linkedin.com/in/belalsaqer) · [Belal7saqer@outlook.com](mailto:Belal7saqer@outlook.com)
+[belalsaqer.web.app](https://belalsaqer.web.app) · [linkedin.com/in/belalsaqer](https://linkedin.com/in/belalsaqer) · [belal7saqer@outlook.com](mailto:belal7saqer@outlook.com)
