@@ -1,16 +1,16 @@
-# Hello, I'm Belal 👋
+# Hello, I'm Belal
 
-**Flutter developer and Computer Science graduate.** I build, test and ship real-time mobile and web apps, in Arabic and English.
+**I build, test and ship real-time mobile and web apps with Flutter, in Arabic and English.**
 
-🌐 **Portfolio:** [belalsaqer.web.app](https://belalsaqer.web.app) · 💼 [LinkedIn](https://linkedin.com/in/belalsaqer) · ✉️ [belal7saqer@outlook.com](mailto:belal7saqer@outlook.com)
+[Portfolio](https://belalsaqer.web.app) · [LinkedIn](https://linkedin.com/in/belalsaqer) · [belal7saqer@outlook.com](mailto:belal7saqer@outlook.com)
 
-- 🏢 Software Development Intern at a POS solutions company (Nov 2026): redesigned an Angular kiosk designer and extended a Flutter kiosk app
-- 💼 3 years of freelancing: 75+ client projects, from complete apps to feature work and fixes
-- ✅ Three live public projects backed by 2,400+ automated tests, with CI
-- 🔬 Co-author of a [research preprint](https://doi.org/10.5281/zenodo.22540659) on Edge AI and Digital Twin systems
-- 🥈 Silver Medal, Huawei ICT Competition
-- 🎓 Misr University for Science and Technology, 2026
-- 🌍 Based in Saudi Arabia, open to on-site and remote roles worldwide
+- **Internship, Nov 2026,** at a POS solutions company: connected its production Flutter kiosk to a web designer without rewriting the app, turned that designer into seven guided steps (Angular), and wrote 462 tests
+- **Freelance, 2022 to 2025:** 75+ client projects, from complete apps to new features and fixes
+- **Own projects:** three live projects below, backed by 2,400+ automated tests and CI
+- **Research:** co-author of a [preprint](https://doi.org/10.5281/zenodo.22540659) on Edge AI and Digital Twin systems
+- **Education:** Computer Science, Misr University for Science and Technology, 2026. Silver Medal, Huawei ICT Competition
+
+Based in Saudi Arabia, open to on-site and remote roles worldwide.
 
 ## Featured Projects
 
