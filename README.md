@@ -11,15 +11,15 @@ Click a picture to open it. No sign-up needed.
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://flowboard-app.web.app"><img src="covers/flowboard.png" alt="FlowBoard: a task board on a computer and the list of boards on a phone"></a>
-<h3>FlowBoard</h3>
-A task board that moves on every open device as it happens. Built solo.
+<a href="https://digital-twin-showcase.web.app/"><img src="covers/digital-twin.png" alt="Digital Twin: three phone screens with a factory dashboard, machines and a CNC machine's readings"></a>
+<h3>Digital Twin for Industrial Machines</h3>
+Factory machines monitored live, with failure predictions on the phone. Graduation project, team of 5, graded A*.
 <ul>
-<li>Roles enforced by Firestore Security Rules, with tests that simulate attacks</li>
-<li>AI-suggested subtasks through a Cloudflare Worker that verifies the user and limits usage</li>
-<li>600+ automated tests</li>
+<li>My part: the Flutter mobile app, with live MQTT telemetry</li>
+<li>The team's model output turned into maintenance alerts</li>
+<li>Role-based access, enforced since graduation by Firestore Security Rules</li>
 </ul>
-<a href="https://flowboard-app.web.app">Open the app</a> · <a href="https://github.com/BelalSaqer/FlowBoard">Code</a>
+<a href="https://digital-twin-showcase.web.app/">Showcase</a> · <a href="https://github.com/BelalSaqer/DigitalTwin_For_Industrial_Machines">Code</a> · <a href="https://doi.org/10.5281/zenodo.22540659">Preprint</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://kiosk-blueprint-demo.web.app"><img src="covers/kiosk-blueprint.png" alt="Kiosk Blueprint: the web designer with its live preview, and the ordering app on a phone"></a>
@@ -35,6 +35,17 @@ Design a self-order kiosk, then run it on a kiosk, a tablet or a phone. Began in
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://flowboard-app.web.app"><img src="covers/flowboard.png" alt="FlowBoard: a task board on a computer and the list of boards on a phone"></a>
+<h3>FlowBoard</h3>
+A task board that moves on every open device as it happens. Built solo.
+<ul>
+<li>Roles enforced by Firestore Security Rules, with tests that simulate attacks</li>
+<li>AI-suggested subtasks through a Cloudflare Worker that verifies the user and limits usage</li>
+<li>600+ automated tests</li>
+</ul>
+<a href="https://flowboard-app.web.app">Open the app</a> · <a href="https://github.com/BelalSaqer/FlowBoard">Code</a>
+</td>
+<td width="50%" valign="top">
 <a href="https://solar-system-3d-viz.web.app"><img src="covers/solar-system.png" alt="Solar System: close to Uranus on a computer, and the whole system on a phone"></a>
 <h3>Solar System Visualization</h3>
 An interactive solar system, drawn from scratch without a 3D engine. Built solo.
@@ -44,17 +55,6 @@ An interactive solar system, drawn from scratch without a 3D engine. Built solo.
 <li>520+ automated tests</li>
 </ul>
 <a href="https://solar-system-3d-viz.web.app">Open the app</a> · <a href="https://github.com/BelalSaqer/Solar-System-Visualization">Code</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://digital-twin-showcase.web.app/"><img src="covers/digital-twin.png" alt="Digital Twin: three phone screens with a factory dashboard, machines and a CNC machine's readings"></a>
-<h3>Digital Twin for Industrial Machines</h3>
-Factory machines monitored live, with failure predictions on the phone. Graduation project, team of 5, graded A*.
-<ul>
-<li>My part: the Flutter mobile app, with live MQTT telemetry</li>
-<li>The team's model output turned into maintenance alerts</li>
-<li>Role-based access, enforced since graduation by Firestore Security Rules</li>
-</ul>
-<a href="https://digital-twin-showcase.web.app/">Showcase</a> · <a href="https://github.com/BelalSaqer/DigitalTwin_For_Industrial_Machines">Code</a> · <a href="https://doi.org/10.5281/zenodo.22540659">Preprint</a>
 </td>
 </tr>
 </table>
