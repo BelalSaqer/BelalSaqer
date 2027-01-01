@@ -11,7 +11,7 @@ Click a picture to open it. No sign-up needed.
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://digital-twin-showcase.web.app/"><img src="covers/digital-twin.png" alt="Digital Twin: three phone screens with a factory dashboard, machines and a CNC machine's readings"></a>
+<a href="https://digital-twin-showcase.web.app/"><img src="covers/digital-twin.png" alt="Digital Twin: three phone screens with the factory overview, a CNC machine close to failure and the alerts"></a>
 <h3>Digital Twin for Industrial Machines</h3>
 Factory machines monitored live, with failure predictions on the phone. Graduation project, team of 5, graded A*.
 <ul>
